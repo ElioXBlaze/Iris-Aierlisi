@@ -1,0 +1,45 @@
+name: 书面授权申请
+description: 申请使用艾尔丽丝（Iris）角色形象；提交不等于获得授权
+title: "[授权申请] "
+labels: ["authorization"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **本仓库保留所有权利，未授予任何权利。**
+
+        提交本 Issue 只是提出请求，**不构成授权**。在未收到著作权人明确、
+        署名、载明范围与期限的**书面许可**之前，请勿以任何形式使用角色形象。
+        完整条款见《版权声明.md》。
+  - type: input
+    id: applicant
+    attributes:
+      label: 申请人 / 机构
+      description: 真实姓名或全称，以及可联系到你的书面联系方式
+      placeholder: 姓名 / 机构 · 邮箱
+    validations:
+      required: true
+  - type: dropdown
+    id: purpose
+    attributes:
+      label: 用途性质
+      options:
+        - 非商业 / 公益
+        - 商业
+        - 个人学习（不公开）
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 具体使用范围
+      description: 用哪些图、是否改动、发布在哪些平台、期限、是否会产生收益
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我理解「未收到书面许可 = 未获授权」，在此之前不会使用
+          required: true
