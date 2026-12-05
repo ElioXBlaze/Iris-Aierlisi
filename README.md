@@ -44,6 +44,8 @@
 「非商用」「不盈利」「仅学习交流」「公益」均不豁免。
 沉默、口头应允、Issue 未被回复、仓库公开可读，都不构成授权。
 
+目前唯一获书面许可的使用方是 [Ibili](https://github.com/ElioXBlaze/Ibili)（著作权人自有项目，仅限两张切图在该项目界面内呈现）；该许可**不授予任何第三方**，边界见本仓库《版权声明.md》「Ibili 项目的有限自用」与 [Ibili 对应声明](https://github.com/ElioXBlaze/Ibili/blob/main/版权声明.md)。
+
 需要授权 → 在本仓库提交「书面授权申请」Issue。
 完整条款以 [版权声明.md](版权声明.md) 为准。
 
