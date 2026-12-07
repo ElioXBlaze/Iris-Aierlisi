@@ -1,18 +1,18 @@
 # 艾尔丽丝（Iris）· 文件指纹
 
 著作权人：ElioXBlaze（晞 / Xi）
-生成时间：2026-12-06 21:53:07（Asia/Shanghai）
+生成时间：2026-12-07 13:00:27（Asia/Shanghai）
 首次公示锚点：git tag v1.0.0
 
 说明：公示 PNG 由创作原件 JPG 无损转换，像素一致，另写入版权元数据；
 创作原件 JPG 与分层源文件由著作权人本地保管，不公开上传。
-本次修订：身世改为龙（母）×精灵（父）混血（隐性血统）；公示 PNG 与内嵌元数据不变，文本文件指纹已重算。
+本次修订：身世改为龙（母）×精灵（父）混血（隐性血统），并增补生日 2 月 7 日（年份不写）与水瓶座；公示 PNG 与内嵌元数据不变，文本文件指纹已重算。
 
 ## 公示文件（本仓库内）
 
-README.md                                                      3016 B  sha256 ddc2e4297fff6f85ca89d5aac364cee291c08c452f6133db1082387940b5e0c4
-艾尔丽丝.md                                                        8611 B  sha256 1fdfd47d42d5afd9ae892c272275efff034c75b041b11e08d4c2f86de1d8bbb7
-版权声明.md                                                        7261 B  sha256 f14c74ab0d00724fec93a4e737428335416d14321cc3d44771c26fb734059321
+README.md                                                      3065 B  sha256 15948dfbcda54e18f77c6cf25a846368d713d8e3ef8f2853962a077ef00d6423
+艾尔丽丝.md                                                        8750 B  sha256 c3ef32a9e5e777ef9e8b6381e37cdff6dd5e4b8e52a1c0a10ca2bff5d6a0e32c
+版权声明.md                                                        7327 B  sha256 6860b9a7d008854c0eb20df4cc711220222c22f3b876a0b971e4247757a027d7
 LICENSE.md                                                     2461 B  sha256 b9e584ab8c2a567f30e3a3aaf26abdb20574be3b439fc749afdfd1e019ebc58f
 model-sheets/iris-model-sheet-normal.png                    1408832 B  sha256 5ff767043c08a8c7a5c3cdeb5b9c2e6f06635b30c237b2803764b8fb94ea0547
 model-sheets/iris-model-sheet-chibi.png                     1881848 B  sha256 87feae0879a5b621568ffacd40e02692007e8f503d7380d43d9a83fc9092a4ef
