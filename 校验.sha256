@@ -1,12 +1,12 @@
 # 艾尔丽丝（Iris）· 文件指纹
 
 著作权人：ElioXBlaze（晞 / Xi）
-生成时间：2026-12-08 18:03:17（Asia/Shanghai）
+生成时间：2026-12-08 21:28:34（Asia/Shanghai）
 首次公示锚点：git tag v1.0.0
 
 说明：公示 PNG 由创作原件 JPG 无损转换，像素一致，另写入版权元数据；
 创作原件 JPG 与分层源文件由著作权人本地保管，不公开上传。
-本次更新：两张公示三视图与创作原件 JPG 同步替换，tEXt / iTXt 元数据重写；学院日常番外与异色圆瞳文字设定一并落地。公示文件与创作原件指纹全量重算。
+本次更新：两张公示三视图由新创作原件 JPG 无损转换替换，tEXt / iTXt 权属元数据重写；两张公示 PNG 与两条创作原件 JPG 指纹重算。三份公示文本文件本次未改动。
 
 ## 公示文件（本仓库内）
 
@@ -14,13 +14,13 @@ README.md                                                      3321 B  sha256 27
 艾尔丽丝.md                                                        8380 B  sha256 b6da6f5cb9880057ab25d2e93332189e41b0151b4061682689b42c05b1b2e24e
 版权声明.md                                                        7753 B  sha256 d8977f4c04297a63cd845690833e7faca29d82c5f9dbf3b2e6d308835590d5e3
 LICENSE.md                                                     2461 B  sha256 b9e584ab8c2a567f30e3a3aaf26abdb20574be3b439fc749afdfd1e019ebc58f
-model-sheets/iris-model-sheet-normal.png                    2003293 B  sha256 96b8a640ec381be5ad7ab172d606c574f16ba9c4536c367186b2a3913ffb44fb
-model-sheets/iris-model-sheet-chibi.png                     1581072 B  sha256 29596eaf8b28b41a718569aafc469fb8f9b105404505b98575476b3175287b9c
+model-sheets/iris-model-sheet-normal.png                    1986281 B  sha256 7ebb01f9d6f8d8a7f093a8024a741f39ae279880b1bef97d57c598d089d2503e
+model-sheets/iris-model-sheet-chibi.png                     2263841 B  sha256 0aa80b75c9e45572f54b71b1c9eaa7aafa2c2e9a09a618230393acffefc006a5
 .github/ISSUE_TEMPLATE/authorization-request.yml               1445 B  sha256 48a5a85a0812baff8246d859a9b8cd86078e917da6ecdfa08f0a28a9f9830fd2
 
 ## 创作原件（未上传，仅记指纹）
 
-9CDF7A82-BEEE-4049-AA77-E7F041C3CBD5.jpg         462916 B  sha256 c85501c83a8df9db0290f6b26a25eec3873cc4f42039be5037adbeb44bc63b1d  → iris-model-sheet-normal.png
-34E7DBED-A4EB-4EC2-980F-BFA0C1DE74F3.jpg         329707 B  sha256 4034f5a160d057281090486980be4074ad892bf6d83db04903fbf70832701014  → iris-model-sheet-chibi.png
+81EEAF27-9214-48F8-A44D-D4231BA8C59A.jpg         381127 B  sha256 bd0b15a0477af08462752c23f7d955f7c4a06477dd2ae169184380eccafbe26b  → iris-model-sheet-normal.png
+51167375-1D65-4C9F-938D-FC8E28A02458.jpg         419003 B  sha256 de0f2f11d56ad0744a6d2d1fd1d1b42f8fd67ddc62e8dd69377a8758da74d6bc  → iris-model-sheet-chibi.png
 
 > 指纹用于证明公示图出自创作原件；不构成任何授权。
