@@ -1,26 +1,24 @@
 # 艾尔丽丝（Iris）· 文件指纹
 
 著作权人：ElioXBlaze（晞 / Xi）
-生成时间：2026-12-08 21:45:04（Asia/Shanghai）
+生成时间：2026-12-09 09:30:29（Asia/Shanghai）
 首次公示锚点：git tag v1.0.0
 
-说明：公示 PNG 由创作原件 JPG 无损转换，像素一致，另写入版权元数据；
-创作原件 JPG 与分层源文件由著作权人本地保管，不公开上传。
-本次更新：正常比例三视图由新创作原件 JPG 无损转换替换，tEXt / iTXt 权属元数据重写；对应公示 PNG 与创作原件 JPG 指纹重算。Q 版三视图及其余公示文件沿用。
+说明：公示三视图为著作权人直接提供的 5120 × 3840 原始 PNG，仓库内文件与原件同一字节，未缩放、未重编码；文件内嵌 XMP 元数据。
+本次更新：两张高分辨率三视图归位至 `model-sheets/`，恢复项目目录结构；三份公示文本文件的图像存证表述与权利客体同步统一，公示 PNG 与全部文本指纹重算。
 
 ## 公示文件（本仓库内）
 
-README.md                                                      3321 B  sha256 277d1ae57f2fd5d0e45b2332a972c0a4ce076eaaee71cb73e6d8424e44539095
-艾尔丽丝.md                                                        8380 B  sha256 b6da6f5cb9880057ab25d2e93332189e41b0151b4061682689b42c05b1b2e24e
-版权声明.md                                                        7753 B  sha256 d8977f4c04297a63cd845690833e7faca29d82c5f9dbf3b2e6d308835590d5e3
+README.md                                                      3362 B  sha256 c9e0223a06d9605f7b4d29aa0ce1f10a0605c846f1dc8a4f4054efef82a25b9b
+艾尔丽丝.md                                                        8332 B  sha256 98f5210b018803d638978c91d3261447ca5c5df604d297b9ffa8bf8b68eb733e
+版权声明.md                                                        7811 B  sha256 018dd52dd5ddeee781aa70d50806d299d9483c96a33a74bfd21fa6f1cecfcb91
 LICENSE.md                                                     2461 B  sha256 b9e584ab8c2a567f30e3a3aaf26abdb20574be3b439fc749afdfd1e019ebc58f
-model-sheets/iris-model-sheet-normal.png                    1986357 B  sha256 0707bb3741676933679bed170b1c63d71d85afe36fa3c7286a1c0b2cfe563cfa
-model-sheets/iris-model-sheet-chibi.png                     2263841 B  sha256 0aa80b75c9e45572f54b71b1c9eaa7aafa2c2e9a09a618230393acffefc006a5
+model-sheets/iris-model-sheet-normal.png                    12904759 B  sha256 459bdbe99919d18b20bcadc210a7673601905e303e82363adccd00bafb24a244
+model-sheets/iris-model-sheet-chibi.png                     17391918 B  sha256 84204a2c45989796207266380999d7a1b1592463be18d2b8f0de976df401a55a
 .github/ISSUE_TEMPLATE/authorization-request.yml               1445 B  sha256 48a5a85a0812baff8246d859a9b8cd86078e917da6ecdfa08f0a28a9f9830fd2
 
-## 创作原件（未上传，仅记指纹）
+## 创作原件（著作权人本地保管）
 
-FDD6748C-49F4-4AC0-A83D-A116BC29E031.jpg         381051 B  sha256 e3b0ceb5c1d99a558d77532ac0c17958f96cc1503ad3c38c895325560d9cfd5f  → iris-model-sheet-normal.png
-51167375-1D65-4C9F-938D-FC8E28A02458.jpg         419003 B  sha256 de0f2f11d56ad0744a6d2d1fd1d1b42f8fd67ddc62e8dd69377a8758da74d6bc  → iris-model-sheet-chibi.png
+两张 5120 × 3840 原始 PNG 与仓库内公示文件为同一文件，未另作转换；分层源文件与生成过程记录由著作权人本地保管、不公开上传。
 
-> 指纹用于证明公示图出自创作原件；不构成任何授权。
+> 指纹用于证明公示文件未被改动；不构成任何授权。
