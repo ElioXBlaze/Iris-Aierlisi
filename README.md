@@ -11,9 +11,9 @@
 > 一个连人群都不敢直视的银发女孩，翻到学院日常番外那一页时，
 > 把人间最好的那部分，一样不落地留在了自己身上。
 
-母亲是龙，父亲是精灵；发尾熔金转绯，左眼浅冰蓝、右眼暖金，平时是一双颜色不同的普通圆瞳，只在发动能力那一瞬右眼才收成竖瞳；肩背带一点圆，父系精灵的清冷还在。她在我们世界的学院日常里，是翻到番外那一页会轻轻抬眼的一格。
+母亲是龙，父亲是精灵；左眼浅冰蓝、右眼暖金，平时是一双颜色不同的普通圆瞳，只在发动能力那一瞬右眼才收成竖瞳；短而贴发的尖耳，淡腮红。162 cm / 52 kg / B 型血 / C 罩杯 / 三围约 84 / 58 / 83，腰线薄、肩背带一点圆。生日 2 月 7 日，水瓶座；年份不写。
 怕生、别扭、爱躲、会崩溃，也温柔、善良、带着一点纯真的勇气和不喧哗的希望。
-生日 2 月 7 日，水瓶座；年份不写。
+她在我们世界的学院日常里，是翻到番外那一页会轻轻抬眼的一格。服装、发型与配饰属各期形象的可变动项，随新形象与时装更新。
 
 ## 设定三视图
 
@@ -34,21 +34,25 @@
 ## 仓库里有什么
 
 - [艾尔丽丝.md](艾尔丽丝.md) —— 仅中文：基本数据、各语音译、番外调性、三视图逐项设定、性格与权属
-- [版权声明.md](版权声明.md) —— 中英双语：权利客体、完整禁止事项、书面授权途径、法律依据
+- [版权声明.md](版权声明.md) —— 中英双语：权利主体与自有账号矩阵、权利客体、已授予许可、禁止事项、法律依据
 - [LICENSE.md](LICENSE.md) —— 专有版权许可：为何不采用任何开放许可证
 - [校验.sha256](校验.sha256) —— 公示文件指纹清单
 - `model-sheets/` —— 两张设定三视图
 
 ## 许可
 
-**专有版权许可 / Proprietary · All Rights Reserved。未授予任何权利。**
+**专有版权许可 / Proprietary · All Rights Reserved。除下列已书面授权者外，未授予任何权利。**
 
-未经著作权人**事先书面授权**，不得转载、复制、改编、二次创作（含同人图、换色重绘、
-周边、AI 生成、模型训练与数据集收录）或用于任何商业用途；
+已获完整书面许可：
+
+- **著作权人自有账号矩阵** —— 以 18704784805、ElioXBlaze@outlook.com 注册、绑定或实名认证的一切账号（含阿里云盘、小红书及后续阵地）：使用、发布、展示、二创、再分发、再授权、商用；
+- **[Ibili](https://github.com/ElioXBlaze/Ibili)**（著作权人自有项目）：使用、复制、展示、改编、二创、再分发、向第三方再授权及商用，不设品类与渠道限制。
+
+边界见 [版权声明.md](版权声明.md)「已授予的书面许可」。上述许可不构成对不特定公众的授权；
+其他任何主体，未经著作权人**事先书面授权**，不得转载、复制、改编、二次创作
+（含同人图、换色重绘、周边、AI 生成、模型训练与数据集收录）或用于任何商业用途；
 「非商用」「不盈利」「仅学习交流」「公益」均不豁免。
 沉默、口头应允、Issue 未被回复、仓库公开可读，都不构成授权。
-
-目前唯一获书面许可的使用方是 [Ibili](https://github.com/ElioXBlaze/Ibili)（著作权人自有项目，仅限两张切图在该项目界面内呈现）；该许可**不授予任何第三方**，边界见本仓库《版权声明.md》「Ibili 项目的有限自用」与 [Ibili 对应声明](https://github.com/ElioXBlaze/Ibili/blob/main/版权声明.md)。
 
 需要授权 → 在本仓库提交「书面授权申请」Issue。
 完整条款以 [版权声明.md](版权声明.md) 为准。
@@ -57,6 +61,11 @@
 
 **English.** The character **Iris (艾尔丽丝)** and all her model sheets and written setting
 are © 2026 ElioXBlaze (晞 / Xi), **all rights reserved**. This repository is **not open
-source** and grants **no permissions**. No reproduction, reposting, adaptation,
-derivative works (including AI training) or commercial use without prior **written**
-permission, whether or not the use is non-profit. See [版权声明.md](版权声明.md).
+source**. Full written permission covering use, adaptation, derivative works,
+redistribution, sublicensing and commercial use is held by the author's own account
+matrix (accounts registered with 18704784805 / ElioXBlaze@outlook.com) and by
+[Ibili](https://github.com/ElioXBlaze/Ibili); both may sublicense. Protected identifiers
+are the character's facial features, body data, parentage, birthday and star sign, plus
+the specific expression of every released look — clothing, hairstyle and accessories are
+variable between releases and remain protected. All other parties require prior
+**written** permission; no non-profit exception applies. See [版权声明.md](版权声明.md).

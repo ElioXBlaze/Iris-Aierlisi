@@ -1,18 +1,18 @@
 # 艾尔丽丝（Iris）· 文件指纹
 
 著作权人：ElioXBlaze（晞 / Xi）
-生成时间：2026-12-09 09:30:29（Asia/Shanghai）
+生成时间：2026-12-09 11:03:06（Asia/Shanghai）
 首次公示锚点：git tag v1.0.0
 
 说明：公示三视图为著作权人直接提供的 5120 × 3840 原始 PNG，仓库内文件与原件同一字节，未缩放、未重编码；文件内嵌 XMP 元数据。
-本次更新：两张高分辨率三视图归位至 `model-sheets/`，恢复项目目录结构；三份公示文本文件的图像存证表述与权利客体同步统一，公示 PNG 与全部文本指纹重算。
+本次更新：权利主体补入自有账号矩阵，Ibili 授权扩为完整书面许可（含二创 / 再分发 / 再授权）；权利客体收敛为脸部特征、身体数据、身世等稳定识别特征，服装与发型列为可变动项；四份公示文本文件指纹重算。
 
 ## 公示文件（本仓库内）
 
-README.md                                                      3362 B  sha256 c9e0223a06d9605f7b4d29aa0ce1f10a0605c846f1dc8a4f4054efef82a25b9b
-艾尔丽丝.md                                                        8332 B  sha256 98f5210b018803d638978c91d3261447ca5c5df604d297b9ffa8bf8b68eb733e
-版权声明.md                                                        7811 B  sha256 018dd52dd5ddeee781aa70d50806d299d9483c96a33a74bfd21fa6f1cecfcb91
-LICENSE.md                                                     2461 B  sha256 b9e584ab8c2a567f30e3a3aaf26abdb20574be3b439fc749afdfd1e019ebc58f
+README.md                                                      4263 B  sha256 435666e4d099e4cf683c3cbb9a863fb77976cccc5b655737ec92887607dd1c9c
+艾尔丽丝.md                                                        8651 B  sha256 bd72f9f190b31f321aecb33e661f685dba805e0d93ca8cc688d200d05cd75cdd
+版权声明.md                                                        10120 B  sha256 ac51b39b0462733b9fe3e4d59c153971eeb89b441aa8bbfe3a806fe830bad315
+LICENSE.md                                                     2741 B  sha256 3e94bad854a9681d7c298ac0c2f257ec5f66b04dc07b84b0581fdfb8e22430e4
 model-sheets/iris-model-sheet-normal.png                    12904759 B  sha256 459bdbe99919d18b20bcadc210a7673601905e303e82363adccd00bafb24a244
 model-sheets/iris-model-sheet-chibi.png                     17391918 B  sha256 84204a2c45989796207266380999d7a1b1592463be18d2b8f0de976df401a55a
 .github/ISSUE_TEMPLATE/authorization-request.yml               1445 B  sha256 48a5a85a0812baff8246d859a9b8cd86078e917da6ecdfa08f0a28a9f9830fd2
