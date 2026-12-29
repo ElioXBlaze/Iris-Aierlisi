@@ -1,17 +1,17 @@
 # 艾尔丽丝（Iris）· 文件指纹
 
 著作权人：ElioXBlaze（晞 / Xi）
-生成时间：2026-12-09 11:03:06（Asia/Shanghai）
+生成时间：2026-12-29 09:41:38（Asia/Shanghai）
 首次公示锚点：git tag v1.0.0
 
 说明：公示三视图为著作权人直接提供的 5120 × 3840 原始 PNG，仓库内文件与原件同一字节，未缩放、未重编码；文件内嵌 XMP 元数据。
-本次更新：权利主体补入自有账号矩阵，Ibili 授权扩为完整书面许可（含二创 / 再分发 / 再授权）；权利客体收敛为脸部特征、身体数据、身世等稳定识别特征，服装与发型列为可变动项；四份公示文本文件指纹重算。
+本次更新：补入「来历与纪年」——角色来自与现实世界平行的架空异世界，该世界以「业火战争」胜利为纪年基准、年序与现实公元纪年大致对应；出生年份明载为公元前 500 年（轴心时代中心年，人类哲学思想集中迸发）；三份公示文本文件指纹重算，LICENSE.md 与两张公示 PNG 未改动、沿用原值。
 
 ## 公示文件（本仓库内）
 
-README.md                                                      4263 B  sha256 435666e4d099e4cf683c3cbb9a863fb77976cccc5b655737ec92887607dd1c9c
-艾尔丽丝.md                                                        8651 B  sha256 bd72f9f190b31f321aecb33e661f685dba805e0d93ca8cc688d200d05cd75cdd
-版权声明.md                                                        10120 B  sha256 ac51b39b0462733b9fe3e4d59c153971eeb89b441aa8bbfe3a806fe830bad315
+README.md                                                      4768 B  sha256 d3b8bb1b04cc16d91b550588e33187b1a9a7e7df440b39b6c1131669fba9a821
+艾尔丽丝.md                                                        10030 B  sha256 9db0be33f664050cbe78711292a6d78b28a286356e2ebf160ad3edfab2eaf5c7
+版权声明.md                                                        10510 B  sha256 bf8df1df44186100032928241754b0805ee58729fa6a58b0261ee407d9cd3504
 LICENSE.md                                                     2741 B  sha256 3e94bad854a9681d7c298ac0c2f257ec5f66b04dc07b84b0581fdfb8e22430e4
 model-sheets/iris-model-sheet-normal.png                    12904759 B  sha256 459bdbe99919d18b20bcadc210a7673601905e303e82363adccd00bafb24a244
 model-sheets/iris-model-sheet-chibi.png                     17391918 B  sha256 84204a2c45989796207266380999d7a1b1592463be18d2b8f0de976df401a55a

@@ -11,8 +11,9 @@
 > 一个连人群都不敢直视的银发女孩，翻到学院日常番外那一页时，
 > 把人间最好的那部分，一样不落地留在了自己身上。
 
-母亲是龙，父亲是精灵；左眼浅冰蓝、右眼暖金，平时是一双颜色不同的普通圆瞳，只在发动能力那一瞬右眼才收成竖瞳；短而贴发的尖耳，淡腮红。162 cm / 52 kg / B 型血 / C 罩杯 / 三围约 84 / 58 / 83，腰线薄、肩背带一点圆。生日 2 月 7 日，水瓶座；年份不写。
+母亲是龙，父亲是精灵；左眼浅冰蓝、右眼暖金，平时是一双颜色不同的普通圆瞳，只在发动能力那一瞬右眼才收成竖瞳；短而贴发的尖耳，淡腮红。162 cm / 52 kg / B 型血 / C 罩杯 / 三围约 84 / 58 / 83，腰线薄、肩背带一点圆。生日 公元前 500 年 2 月 7 日，水瓶座。
 怕生、别扭、爱躲、会崩溃，也温柔、善良、带着一点纯真的勇气和不喧哗的希望。
+她来自与现实世界平行的架空异世界；该世界以「业火战争」胜利为纪年基准，年序与现实公元纪年大致对应。生于公元前 500 年，正值轴心时代的中心，诸学并起、问辩成风，人类哲学思想在同一世纪里集中迸发。
 她在我们世界的学院日常里，是翻到番外那一页会轻轻抬眼的一格。服装、发型与配饰属各期形象的可变动项，随新形象与时装更新。
 
 ## 设定三视图
@@ -65,7 +66,7 @@ source**. Full written permission covering use, adaptation, derivative works,
 redistribution, sublicensing and commercial use is held by the author's own account
 matrix (accounts registered with 18704784805 / ElioXBlaze@outlook.com) and by
 [Ibili](https://github.com/ElioXBlaze/Ibili); both may sublicense. Protected identifiers
-are the character's facial features, body data, parentage, birthday and star sign, plus
+are the character's facial features, body data, parentage and origin (a parallel fictional world whose calendar is anchored to the victory of the "Yehuo War" / 业火战争 and runs roughly parallel to the Common Era), birthday (7 February, 500 BCE, the central year of the Axial Age) and star sign, plus
 the specific expression of every released look — clothing, hairstyle and accessories are
 variable between releases and remain protected. All other parties require prior
 **written** permission; no non-profit exception applies. See [版权声明.md](版权声明.md).
